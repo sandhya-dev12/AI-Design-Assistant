@@ -1,0 +1,6 @@
+[
+  {"id":"T1","name":"Bold Photo Background","tags":["youth","photo","bold","modern"], "thumbnail":"data/thumbnails/t1.png"},
+  {"id":"T2","name":"Minimal Text-First","tags":["minimal","formal","conference","text-first"], "thumbnail":"data/thumbnails/t2.png"},
+  {"id":"T3","name":"Festival Color Splash","tags":["festival","colorful","fun","party"], "thumbnail":"data/thumbnails/t3.png"},
+  {"id":"T4","name":"Academic Poster","tags":["academic","professional","formal","seminar"], "thumbnail":"data/thumbnails/t4.png"}
+]

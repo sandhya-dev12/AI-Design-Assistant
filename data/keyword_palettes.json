@@ -1,0 +1,8 @@
+{
+  "tech": ["#0f172a", "#0ea5e9", "#94a3b8"],
+  "festival": ["#ff7f11", "#ffd60a", "#ff006e"],
+  "minimal": ["#ffffff", "#111827", "#6b7280"],
+  "vintage": ["#6b4f4f", "#c9a66b", "#f2e3c4"],
+  "nature": ["#1b5e20", "#66bb6a", "#c8e6c9"],
+  "academic": ["#0b3d91", "#f1f5f9", "#374151"]
+}
